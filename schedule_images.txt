@@ -5,10 +5,22 @@
 # 支持指定架构
 # --platform=linux/arm64 xiaoyaliu/alist
 
+
+vaultwarden/server
+iyuucn/iyuuplus-dev
+estrellaxd/auto_bangumi
+homeassistant/home-assistant
+--platform=linux/x86-64 linuxserver/emby
+jxxghp/moviepilot-v2
+linuxserver/qbittorrent
+deluan/navidrome
 rustdesk/rustdesk-server-s6
 
-# LLM
-justsong/one-api
+allanpk716/chinesesubfinder
+xhongc/music_tag_web
+portainer/portainer-ce
+finab/bark-server
+
 
 # immich doesn't have a latest tag
 ghcr.io/immich-app/immich-server:release 
@@ -18,21 +30,7 @@ docker.io/tensorchord/pgvecto-rs:pg14-v0.2.0@sha256:739cdd626151ff1f796dc95a6591
 
 ghcr.io/miguelangel-nubla/immich-upload-optimizer:latest
 
-# aliyunpan-sync doesn't have a latest tag either
---platform=linux/amd64 tickstep/aliyunpan-sync:v0.3.5
+# LLM
+justsong/one-api
 
-iyuucn/iyuuplus-dev
-estrellaxd/auto_bangumi
-homeassistant/home-assistant
---platform=linux/x86-64 linuxserver/emby
-jxxghp/moviepilot-v2
-linuxserver/qbittorrent
-allanpk716/chinesesubfinder
-deluan/navidrome
-xhongc/music_tag_web
-portainer/portainer-ce
-binwiederhier/ntfy
-finab/bark-server
-vaultwarden/server
-dockurr/macos
-yaotutu/folder2podcast
+
