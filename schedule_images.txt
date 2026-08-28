@@ -20,7 +20,7 @@ allanpk716/chinesesubfinder
 xhongc/music_tag_web
 portainer/portainer-ce
 finab/bark-server
-
+binwiederhier/ntfy
 
 # immich doesn't have a latest tag
 ghcr.io/immich-app/immich-server:release 
