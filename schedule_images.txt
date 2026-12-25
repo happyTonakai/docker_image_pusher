@@ -11,7 +11,7 @@ iyuucn/iyuuplus-dev
 estrellaxd/auto_bangumi
 homeassistant/home-assistant
 --platform=linux/x86-64 linuxserver/emby
-jxxghp/moviepilot-v2
+jxxghp/moviepilot-v3
 linuxserver/qbittorrent
 deluan/navidrome
 rustdesk/rustdesk-server-s6
